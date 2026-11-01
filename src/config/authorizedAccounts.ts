@@ -42,5 +42,23 @@ export const AUTHORIZED_ACCOUNTS: NotaryAccount[] = [
       physicalStampingPreference: true,
     },
     createdAt: '2026-01-01',
+  },
+  {
+    username: 'adv.rokade',
+    password: 'adv.rokade@onlinenotary',
+    role: 'notary',
+    profile: {
+      firmName: 'Adv. Bhagwan Rokade',
+      notaryName: 'Adv. Bhagwan Rokade',
+      qualifications: 'B.A, LL.B, Notary Public',
+      regNo: 'Reg. No. 52799 / Govt. of India',
+      areaOfPractice: 'Ulhasnagar',
+      officeAddress: '101, First Floor, Sana Apartment, Station road, Vangani East, 421503',
+      mobile: '+91 97662 70713',
+      email: 'adv.bhagwanrokade87@gmail.com',
+      verificationDomain: 'notary.rokade.in',
+      physicalStampingPreference: true,
+    },
+    createdAt: '2026-01-01',
   }
 ];
